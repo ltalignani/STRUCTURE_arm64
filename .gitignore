@@ -1,0 +1,20 @@
+CLAUDE.md
+CONTEXT.md
+.claude
+HOW_TO_RUN_STRUCTURE
+.DS_Store
+
+# Compiled Java bytecode (generated from source)
+*.class
+
+# C build artifacts
+*.o
+library/neighbor/neighbor
+library/neighbor/drawtree
+library/exe/
+
+# STRUCTURE simulation binary (external, not part of this repo)
+bin/
+
+# AI session memory (local only)
+memory/
