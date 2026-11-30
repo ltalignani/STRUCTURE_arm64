@@ -2,6 +2,20 @@
 
 A Java Swing desktop application providing a graphical interface for the [STRUCTURE](https://web.stanford.edu/group/pritchardlab/structure.html) population genetics software. It allows users to configure simulation parameters, launch STRUCTURE runs, and visualize results through various plots (FST, Alpha, Likelihood, LnPD, Recombination, sampling ratio, phylogenetic trees).
 
+> This is an unofficial, modified redistribution of the STRUCTURE 2.3.4 frontend, made with the permission of Jonathan Pritchard. It is not maintained or endorsed by the Pritchard lab. The official page is https://web.stanford.edu/group/pritchardlab/structure.html.
+
+## Citation
+
+If you use STRUCTURE, cite the original papers, not this repository:
+
+- Pritchard JK, Stephens M, Donnelly P (2000). Inference of population structure using multilocus genotype data. *Genetics* 155:945-959.
+
+Depending on the models used, also cite Falush et al. (2003, *Genetics* 164:1567-1587), Falush et al. (2007, *Molecular Ecology Notes* 7:574-578) and Hubisz et al. (2009, *Molecular Ecology Resources* 9:1322-1332). Full references are in [NOTICE](NOTICE).
+
+## Licence
+
+The original STRUCTURE code has no licence; redistribution of modified versions is permitted by its author. Changes made in this repository are under the MIT License. PHYLIP (`library/neighbor`) keeps its own non-commercial terms. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+
 ## Requirements
 
 - **macOS** Apple Silicon (ARM64), macOS 13 or later
@@ -36,9 +50,10 @@ chmod +x bin/structure
 ### 3. Launch the application
 
 ```bash
-cd /Users/loic/structure_frontend_src
 java -jar class/Structure.jar
 ```
+
+`class/Structure.jar` is no longer stored in the repository: it bundled precompiled third-party classes without their licences. It will be produced by the build (work in progress).
 
 Or double-click **Structure.app** in `/Applications` (see macOS app section below).
 
@@ -48,7 +63,7 @@ Or double-click **Structure.app** in `/Applications` (see macOS app section belo
 
 ```
 structure_frontend_src/
-├── class/Structure.jar          # Pre-built Java application archive
+├── class/Structure.jar          # Java application archive (built, not versioned)
 ├── bin/structure                # STRUCTURE binary (not included — place here)
 ├── library/neighbor/            # PHYLIP 3.68 neighbor-joining C source
 │   ├── neighbor.c               # Main program (includes drawtree.c directly)

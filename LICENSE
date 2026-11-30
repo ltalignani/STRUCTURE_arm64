@@ -1,0 +1,45 @@
+This repository is a modified redistribution of the STRUCTURE frontend
+(version 2.3.4) by the Pritchard lab. It contains material under several
+sets of terms. See NOTICE for the full list of components.
+
+1. STRUCTURE frontend (original Pritchard lab code)
+
+   STRUCTURE was released without a licence. On 30 November 2026, Jonathan
+   Pritchard confirmed in writing that no licence was ever specified and that
+   redistribution of modified versions is permitted. This repository relies
+   on that permission. It is not an official release of the Pritchard lab.
+
+2. Modifications made in this repository
+
+   Changes to the original code and all new files written for this
+   repository are released under the MIT License:
+
+   MIT License
+
+   Copyright (c) 2026 Loïc Talignani
+
+   Permission is hereby granted, free of charge, to any person obtaining a
+   copy of this software and associated documentation files (the
+   "Software"), to deal in the Software without restriction, including
+   without limitation the rights to use, copy, modify, merge, publish,
+   distribute, sublicense, and/or sell copies of the Software, and to permit
+   persons to whom the Software is furnished to do so, subject to the
+   following conditions:
+
+   The above copyright notice and this permission notice shall be included
+   in all copies or substantial portions of the Software.
+
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+3. Third-party components
+
+   Third-party components keep their own terms, listed in NOTICE. In
+   particular, PHYLIP (library/neighbor) may only be distributed free of
+   charge and may not be integrated with a product or service that
+   generates revenue (see library/neighbor/COPYRIGHT).
