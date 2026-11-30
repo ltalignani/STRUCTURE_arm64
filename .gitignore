@@ -20,3 +20,6 @@ bin/
 memory/
 # Built Java archive (produced by the build, not versioned)
 class/*.jar
+
+# Build output
+build/
