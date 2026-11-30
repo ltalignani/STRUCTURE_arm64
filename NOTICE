@@ -27,6 +27,17 @@ PHYLIP neighbor (library/neighbor)
   modified versions must say they are based on PHYLIP). This copy is
   modified: one-line fix in neighbor.c and a new Makefile.
 
+JAS(2) Plotter (third_party/jas-plotter)
+  Copyright 2000-2007 CERN, SLAC, University of California Santa Cruz.
+  LGPL-2.1 or later (third_party/jas-plotter/COPYING). Version 2.2.10 from
+  Debian, modified: see third_party/README.md. GifEncoder and ImageEncoder:
+  Copyright Jef Poskanzer, BSD-2-Clause.
+  XMLCharacterProperties: Copyright 2010 Giovanni Mascellani, LGPL-2.1+.
+
+TableLayout (third_party/tablelayout)
+  Copyright 2001-2009 Daniel Barbalace. Clearthought Software License 2.0
+  (third_party/tablelayout/LICENSE). Unmodified.
+
 STRUCTURE engine (not included)
   The C engine is not stored in this repository. It is downloaded from the
   official Pritchard lab archive at build time.

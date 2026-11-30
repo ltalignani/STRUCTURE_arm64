@@ -39,7 +39,8 @@ sets of terms. See NOTICE for the full list of components.
 
 3. Third-party components
 
-   Third-party components keep their own terms, listed in NOTICE. In
-   particular, PHYLIP (library/neighbor) may only be distributed free of
+   Third-party components keep their own terms, listed in NOTICE: JAS
+   (third_party/jas-plotter, LGPL-2.1+) and TableLayout
+   (third_party/tablelayout, Clearthought Software License 2.0). PHYLIP (library/neighbor) may only be distributed free of
    charge and may not be integrated with a product or service that
    generates revenue (see library/neighbor/COPYRIGHT).
