@@ -18,3 +18,5 @@ bin/
 
 # AI session memory (local only)
 memory/
+# Built Java archive (produced by the build, not versioned)
+class/*.jar

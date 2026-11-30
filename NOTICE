@@ -1,0 +1,55 @@
+STRUCTURE frontend, modified redistribution
+==========================================
+
+This is an unofficial, modified redistribution of the STRUCTURE 2.3.4
+frontend, made with the permission of Jonathan Pritchard. It is not
+maintained or endorsed by the Pritchard lab.
+
+Official STRUCTURE page:
+https://web.stanford.edu/group/pritchardlab/structure.html
+
+
+Components
+----------
+
+STRUCTURE frontend (Java sources, images)
+  Authors: Pritchard lab, Stanford University.
+  Terms: no licence specified upstream; redistribution of modified versions
+  permitted in writing by J. Pritchard (30 November 2026).
+
+Modifications in this repository
+  Copyright (c) 2026 Loïc Talignani. MIT License (see LICENSE).
+
+PHYLIP neighbor (library/neighbor)
+  Copyright 1980-2008 University of Washington. Based on PHYLIP 3.6.
+  Terms: see library/neighbor/COPYRIGHT (free distribution only; not to be
+  integrated with or called by a revenue-generating product or service;
+  modified versions must say they are based on PHYLIP). This copy is
+  modified: one-line fix in neighbor.c and a new Makefile.
+
+STRUCTURE engine (not included)
+  The C engine is not stored in this repository. It is downloaded from the
+  official Pritchard lab archive at build time.
+
+
+Citation
+--------
+
+If you use STRUCTURE, cite the original papers, not this repository:
+
+  Pritchard JK, Stephens M, Donnelly P (2000). Inference of population
+  structure using multilocus genotype data. Genetics 155:945-959.
+
+And, depending on the models used:
+
+  Falush D, Stephens M, Pritchard JK (2003). Inference of population
+  structure using multilocus genotype data: linked loci and correlated
+  allele frequencies. Genetics 164:1567-1587.
+
+  Falush D, Stephens M, Pritchard JK (2007). Inference of population
+  structure using multilocus genotype data: dominant markers and null
+  alleles. Molecular Ecology Notes 7:574-578.
+
+  Hubisz MJ, Falush D, Stephens M, Pritchard JK (2009). Inferring weak
+  population structure with the assistance of sample group information.
+  Molecular Ecology Resources 9:1322-1332.
